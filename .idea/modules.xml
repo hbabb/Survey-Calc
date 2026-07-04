@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/survey-calc.iml" filepath="$PROJECT_DIR$/.idea/survey-calc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/survey-calc-core.iml" filepath="$PROJECT_DIR$/.idea/survey-calc-core.iml" />
     </modules>
   </component>
 </project>
